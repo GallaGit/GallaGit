@@ -124,13 +124,13 @@ External Tools & Services
 ## 🎯 Goals 2026 - 2027
 
 <p align="center">
-  <b>Overall Progress: 68,1%</b><br>
-  <img src="https://progress-bar.xyz/68/?width=250&color=e3b341" alt="68.1% Overall Progress"/>
+  <b>Overall Progress: 68,8%</b><br>
+  <img src="https://progress-bar.xyz/68/?width=250&color=e3b341" alt="68.8% Overall Progress"/>
 </p>
 
 | Goal | Progress | Evidence | Target Completion |
 |:---|:---:|:---:|:---:|
-| ✅ Complete my AI Engineering program | 95% | [Certificate](https://certificate.4geeks.com/dda8d1348c357372c96a034572b595860c35a1ad) | Dec 2026 |
+| ✅ Complete my AI Engineering program | 100% | [Certificate](https://certificate.4geeks.com/dda8d1348c357372c96a034572b595860c35a1ad) | Dec 2026 |
 | 💪 Build and deploy 2 full-stack applications | 75% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Dec 2026 |
 | 🤖 Develop 2 production-oriented AI applications | 70% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Dec 2026 |
 | 🗄️ Build an application demonstrating backend architecture and database fundamentals | 90% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Jun 2027 |
