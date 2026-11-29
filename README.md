@@ -12,7 +12,7 @@ I enjoy understanding how systems work end to end — from the user interface an
 
 ## 🚀 About Me
 
-- 🎓 AI Engineering Graduate from 4Geeks Academy
+- 🎓 [AI Engineering Graduate from 4Geeks Academy](https://certificate.4geeks.com/dda8d1348c357372c96a034572b595860c35a1ad)
 - 💻 Building Full Stack applications with JavaScript, TypeScript and Python
 - 🔌 Developing and consuming REST APIs with FastAPI
 - 🤖 Building AI-powered applications and experimenting with AI agents
@@ -130,7 +130,7 @@ External Tools & Services
 
 | Goal | Progress | Evidence | Target Completion |
 |:---|:---:|:---:|:---:|
-| ✅ Complete my AI Engineering program | 95% | Certificate on hold | Dec 2026 |
+| ✅ Complete my AI Engineering program | 95% | [Certificate](https://certificate.4geeks.com/dda8d1348c357372c96a034572b595860c35a1ad) | Dec 2026 |
 | 💪 Build and deploy 2 full-stack applications | 75% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Dec 2026 |
 | 🤖 Develop 2 production-oriented AI applications | 70% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Dec 2026 |
 | 🗄️ Build an application demonstrating backend architecture and database fundamentals | 90% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Jun 2027 |
