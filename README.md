@@ -89,6 +89,7 @@ I enjoy understanding how systems work end to end — from the user interface an
 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![VPS](https://img.shields.io/badge/VPS-1F2937?style=for-the-badge&logo=linux&logoColor=white)
 
 ---
 
