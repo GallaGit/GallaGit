@@ -28,6 +28,19 @@ I enjoy understanding how systems work end to end — from the user interface an
 
 ## 🛠️ Tech Stack
 
+### AI & Automation
+
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7A1F2B?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge)
+
+---
+
+
 ### Frontend
 
 
@@ -52,18 +65,6 @@ I enjoy understanding how systems work end to end — from the user interface an
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
 ![IndexedDB](https://img.shields.io/badge/IndexedDB-1F2937?style=for-the-badge)
 ![CSV](https://img.shields.io/badge/CSV-217346?style=for-the-badge)
-
----
-
-### AI & Automation
-
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-7A1F2B?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge)
 
 ---
 
