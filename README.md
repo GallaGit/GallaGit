@@ -2,14 +2,6 @@
   <img src="gitbanner.svg" alt="Ociel Gallardo — AI Engineer · Full-Stack Developer" width="100%">
 </p>
 
-### AI Engineer
-
-Building my skills through real projects focused on **AI Engineer, Full Stack Development, APIs, AI applications, automation, and software engineering practices**.
-
-I enjoy understanding how systems work end to end — from the user interface and business logic to APIs, data persistence, and AI agents.
-
----
-
 ## 🚀 About Me
 
 - 🎓 [AI Engineering Graduate from 4Geeks Academy](https://certificate.4geeks.com/dda8d1348c357372c96a034572b595860c35a1ad)
