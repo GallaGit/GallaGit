@@ -113,18 +113,6 @@ External Tools & Services
 
 ---
 
-## 🚀 Technologies I'm Currently Learning
-
-| 👨‍💻 Technology | 📊 Progress | 📅 Start Date | 🏁 Target End Date | 🚦 Status | 🎓 Institution |
-|---|---:|---|---|---|---|
-| Python | 15% | 25/11/2026 | 25/01/2027 | 🟡 In Progress | freeCodeCamp <br> 4Geeks |
-| RAG | 10% | TBD | TBD | ⚪ Planned | 4Geeks |
-| AI Agents | 20% | TBD | TBD | ⚪ Planned | 4Geeks |
-| Evals & Security | 10% | TBD | TBD | ⚪ Planned | 4Geeks |
-| LangGraph | 10% | TBD | TBD | ⚪ Planned | 4Geeks |
-
----
-
 ## 🎯 Goals 2026 - 2027
 
 <p align="center">
