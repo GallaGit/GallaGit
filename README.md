@@ -116,16 +116,16 @@ External Tools & Services
 ## 🎯 Goals 2026 - 2027
 
 <p align="center">
-  <b>Overall Progress: 68,8%</b><br>
-  <img src="https://progress-bar.xyz/68/?width=250&color=e3b341" alt="68.8% Overall Progress"/>
+  <b>Overall Progress: 71,3%</b><br>
+  <img src="https://progress-bar.xyz/71/?width=250&color=e3b341" alt="71.3% Overall Progress"/>
 </p>
 
 | Goal | Progress | Evidence | Target Completion |
 |:---|:---:|:---:|:---:|
 | ✅ Complete my AI Engineering program | 100% | [Certificate](https://certificate.4geeks.com/dda8d1348c357372c96a034572b595860c35a1ad) | Dec 2026 |
-| 💪 Build and deploy 2 full-stack applications | 75% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Dec 2026 |
-| 🤖 Develop 2 production-oriented AI applications | 70% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Dec 2026 |
-| 🗄️ Build an application demonstrating backend architecture and database fundamentals | 90% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[GallaIA](https://github.com/GallaGit/GallaIA) | Jun 2027 |
+| 💪 Build and deploy 2 full-stack applications | 80% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[Healthcore](https://github.com/GallaGit/Healthcore) | Dec 2026 |
+| 🤖 Develop 2 production-oriented AI applications | 80% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[Healthcore](https://github.com/GallaGit/Healthcore) | Dec 2026 |
+| 🗄️ Build an application demonstrating backend architecture and database fundamentals | 95% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[Healthcore](https://github.com/GallaGit/Healthcore) | Jun 2027 |
 | 📚 Build and deploy a RAG application | 70% | [HealthCore](https://github.com/GallaGit/Healthcore) | Mar 2027 |
 | 🌱 Make 3 meaningful Open Source contributions | 100% | [AnythingMCP](https://github.com/HelpCode-ai/anythingmcp)<br>[FileMaker adapter](https://github.com/HelpCode-ai/anythingmcp/pull/1624)<br>[Wazuh adapter](https://github.com/HelpCode-ai/anythingmcp/pull/1461)<br>[Immich adapter](https://github.com/HelpCode-ai/anythingmcp/pull/1329)<br>[ship-safe: Cursor MCP quickstart](https://github.com/asamassekou10/ship-safe/pull/238) | Dec 2026 |
 | 📂 Publish a professional developer portfolio with at least 4 projects | 30% | [Portafolio](https://github.com/GallaGit/Portafolio) | Mar 2027 |
