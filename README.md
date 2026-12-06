@@ -116,7 +116,7 @@ External Tools & Services
 ## 🎯 Goals 2026 - 2027
 
 <p align="center">
-  <b>Overall Progress: 71,3%</b><br>
+  <b>Overall Progress: 73,75%</b><br>
   <img src="https://progress-bar.xyz/71/?width=250&color=e3b341" alt="71.3% Overall Progress"/>
 </p>
 
@@ -124,7 +124,7 @@ External Tools & Services
 |:---|:---:|:---:|:---:|
 | ✅ Complete my AI Engineering program | 100% | [Certificate](https://certificate.4geeks.com/dda8d1348c357372c96a034572b595860c35a1ad) | Dec 2026 |
 | 💪 Build and deploy 2 full-stack applications | 80% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[Healthcore](https://github.com/GallaGit/Healthcore) | Dec 2026 |
-| 🤖 Develop 2 production-oriented AI applications | 80% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[Healthcore](https://github.com/GallaGit/Healthcore) | Dec 2026 |
+| 🤖 Develop 2 production-oriented AI applications | 100% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[Healthcore](https://github.com/GallaGit/Healthcore) | Dec 2026 |
 | 🗄️ Build an application demonstrating backend architecture and database fundamentals | 95% | [GallaDev Workspace](https://github.com/GallaGit/GallaDev_workspace)<br>[Healthcore](https://github.com/GallaGit/Healthcore) | Jun 2027 |
 | 📚 Build and deploy a RAG application | 70% | [HealthCore](https://github.com/GallaGit/Healthcore) | Mar 2027 |
 | 🌱 Make 3 meaningful Open Source contributions | 100% | [AnythingMCP](https://github.com/HelpCode-ai/anythingmcp)<br>[FileMaker adapter](https://github.com/HelpCode-ai/anythingmcp/pull/1624)<br>[Wazuh adapter](https://github.com/HelpCode-ai/anythingmcp/pull/1461)<br>[Immich adapter](https://github.com/HelpCode-ai/anythingmcp/pull/1329)<br>[ship-safe: Cursor MCP quickstart](https://github.com/asamassekou10/ship-safe/pull/238) | Dec 2026 |
